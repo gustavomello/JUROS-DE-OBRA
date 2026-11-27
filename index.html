@@ -487,7 +487,7 @@
       <div class="table-wrap">
         <table id="tabSim">
           <thead><tr><th>Mês</th><th>Vencimento</th><th>% obra</th><th>Juros de obra</th><th>Parcela da entrada</th>
-            <th class="col-int">Intermediária</th><th>Desembolso total mensal</th></tr></thead>
+            <th class="col-int">Intermediária</th><th>Soma</th></tr></thead>
           <tbody>${linhas.map((l, i) => `<tr>
             <td>${l.m}</td><td>${l.data}</td><td>${pct(l.perc)}</td><td>${brl(l.jo)}</td>
             <td><input class="money parcela" data-i="${i}" type="text" inputmode="decimal" value="${fmt(estado.parcelas[i])}"></td>
@@ -837,7 +837,7 @@
         ${contatos ? `<div class="bloco largo"><h4>Contatos</h4><div class="pares">${contatos}</div></div>` : ''}
       </div>
       <table>
-        <thead><tr><th>Mês</th><th>Vencimento</th><th>% obra</th><th>Juros de obra</th><th>Parcela da entrada</th><th>Desembolso total</th></tr></thead>
+        <thead><tr><th>Mês</th><th>Vencimento</th><th>% obra</th><th>Juros de obra</th><th>Parcela da entrada</th><th>Soma</th></tr></thead>
         <tbody>
           <tr class="ato"><td>Ato</td><td>${dataMes(0)}</td><td>—</td><td>—</td><td>${brl(estado.ato)}</td><td class="total">${brl(estado.ato)}</td></tr>
           ${linhas.map((l, i) => `<tr><td>${l.m}</td><td>${l.data}</td><td>${pct(l.perc)}</td><td>${brl(l.jo)}</td>
