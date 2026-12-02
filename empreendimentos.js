@@ -18,7 +18,7 @@ window.EMPREENDIMENTOS = [
     "entrega": "2028-07",
     "entregaContratual": "2029-06",
     "limiteEntrada": "2028-06",
-    "percentualObra": 7.42,
+    "percentualObra": 10.69,
     "cotaTerreno": 10000,
     "tipos": [
       { "nome": "Com sacada", "valor": 235000 },
@@ -31,7 +31,7 @@ window.EMPREENDIMENTOS = [
     "cidade": "Pelotas",
     "entrega": "2027-06",
     "entregaContratual": "2028-11",
-    "percentualObra": 71.95,
+    "percentualObra": 81.00,
     "cotaTerreno": 10000,
     "tipos": [
       { "nome": "Padrão", "valor": 227000 },
